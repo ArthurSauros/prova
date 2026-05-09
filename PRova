@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h3>"DevStream"</h3>
+    <div class="meio">    
+        <h3>Home</h3>
+        <h3>Filmes e Shows</h3>
+        <h3>Suporte  </h3>
+        <h3>Assinatura</h3>
+    </div>
+    <h3>pesquisa</h3>
+
+    </header>
+    <div class="tela1">
+            <img src="netflix.jpg" alt="filmes">
+    
+
+
+    </div>
+</body>
+</html>
+
+css:
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 5%;
+    padding-right: 5%;
+    background-color: brown;
+}
+
+.meio {
+    display: flex;
+}
